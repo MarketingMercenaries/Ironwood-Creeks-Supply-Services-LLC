@@ -1,0 +1,438 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ironwood Creeks | Supply & Services</title>
+<meta name="description" content="Ironwood Creeks Supply & Services LLC provides federal supply, facility services, and business support.">
+<meta name="theme-color" content="#10221d">
+<style>
+:root{
+  --ink:#10221d;--ink2:#18352d;--paper:#f4f0e8;--paper2:#faf8f3;--sand:#b49562;
+  --sand2:#d4c19c;--muted:#66716b;--line:#d7d2c7;--white:#fff;--max:1180px
+}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;color:#1e2723;background:#fff;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit}.shell{width:min(calc(100% - 48px),var(--max));margin:auto}
+.skip{position:absolute;left:-9999px}.skip:focus{left:14px;top:14px;background:#fff;padding:10px 14px;z-index:200}
+
+header{position:sticky;top:0;z-index:80;background:rgba(244,240,232,.95);backdrop-filter:blur(14px);border-bottom:1px solid rgba(16,34,29,.08)}
+nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:28px;position:relative}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+.logo{width:42px;height:42px;flex:0 0 42px}
+.logo svg{display:block;width:100%;height:100%}
+.brandtext{line-height:1}.brandtext b{display:block;letter-spacing:.13em;font-size:13px}.brandtext small{display:block;margin-top:6px;letter-spacing:.19em;font-size:9px;color:#66716b}
+.links{display:flex;gap:28px;align-items:center}.links a{text-decoration:none;font-size:13px;font-weight:600}.links .contact{border:1px solid #42544e;padding:10px 16px;border-radius:999px;transition:.2s ease}
+.links .contact:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.menu{display:none;background:none;border:0;padding:8px;cursor:pointer}.menu span{display:block;width:23px;height:2px;background:var(--ink);margin:5px 0}
+
+.hero{background:var(--paper);position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;right:-140px;top:-130px;width:520px;height:520px;border:1px solid rgba(16,34,29,.08);border-radius:50%}
+.hero:after{content:"";position:absolute;left:-10%;right:-10%;bottom:-140px;height:300px;border-radius:50%;border-top:1px solid rgba(180,149,98,.5);transform:rotate(-4deg)}
+.hero-lines{position:absolute;inset:auto 0 0 0;width:100%;height:300px;opacity:.7;pointer-events:none}
+.hero-lines path{fill:none;stroke:rgba(180,149,98,.26);stroke-width:1.2}
+.hero-grid{min-height:690px;display:grid;grid-template-columns:1.25fr .75fr;gap:82px;align-items:center;position:relative;z-index:1;padding:90px 0 110px}
+.kicker{font-size:11px;letter-spacing:.17em;text-transform:uppercase;color:var(--ink2);font-weight:700;margin-bottom:24px}.kicker:before{content:"";display:inline-block;width:28px;height:1px;background:var(--sand);vertical-align:middle;margin-right:10px}
+h1,h2,h3{font-family:Georgia,'Times New Roman',serif;font-weight:500;color:var(--ink)}
+h1{font-size:clamp(58px,7vw,92px);line-height:.94;letter-spacing:-.055em;margin:0;max-width:800px}
+.lede{font-size:20px;color:#53605a;max-width:700px;margin:30px 0 34px}
+.actions{display:flex;gap:18px;align-items:center;flex-wrap:wrap}.button{background:var(--ink);color:#fff;text-decoration:none;padding:14px 21px;border-radius:999px;font-weight:700;font-size:14px;box-shadow:0 12px 25px rgba(16,34,29,.12);transition:.2s ease}.button:hover{background:var(--ink2);transform:translateY(-1px)}.ghost{text-decoration:none;font-weight:700;font-size:14px}.ghost:hover{text-decoration:underline}
+.hero-note{margin-top:42px;display:flex;gap:26px;padding-top:18px;border-top:1px solid rgba(16,34,29,.12);max-width:690px}.hero-note div{min-width:130px}.hero-note small{display:block;font-size:9px;letter-spacing:.15em;text-transform:uppercase;color:#89928e;font-weight:700}.hero-note b{display:block;font-size:13px;color:var(--ink);margin-top:5px}
+
+.side{align-self:end;border-top:1px solid rgba(16,34,29,.25);margin-bottom:20px}
+.side-title{font-size:10px;letter-spacing:.17em;text-transform:uppercase;color:#7b837f;font-weight:700;padding:16px 0 4px}
+.side-row{display:grid;grid-template-columns:38px 1fr;gap:10px;border-bottom:1px solid rgba(16,34,29,.12);padding:18px 0;transition:.2s ease}
+.side-row:hover{padding-left:7px}
+.side-row span{font-size:10px;color:var(--sand);font-weight:700}.side-row b{display:block;color:var(--ink);font-size:16px}.side-row small{display:block;color:#6a746f;margin-top:3px;font-size:12px}
+
+.trust{background:var(--paper);border-top:1px solid rgba(16,34,29,.13)}.trust-grid{display:grid;grid-template-columns:repeat(3,1fr)}
+.trust-grid div{padding:22px 22px 24px 0}.trust-grid div+div{border-left:1px solid rgba(16,34,29,.12);padding-left:26px}.trust b{display:block;font-size:13px;color:var(--ink)}.trust small{font-size:11px;color:#6e7872}
+
+.statement{padding:105px 0 65px}.section-grid{display:grid;grid-template-columns:190px 1fr;gap:58px}.eyebrow{font-size:10px;letter-spacing:.19em;text-transform:uppercase;color:#808984;font-weight:700;margin:0}.statement h2,.dark h2,.contract h2,.cta h2{font-size:clamp(40px,5vw,66px);line-height:1.04;letter-spacing:-.04em;margin:0}.statement .intro{font-size:18px;color:var(--muted);max-width:680px}
+.capabilities{padding-bottom:115px}.caplist{border-top:1px solid var(--line)}
+.cap{display:grid;grid-template-columns:70px .85fr 1.2fr;gap:34px;padding:40px 0 44px;border-bottom:1px solid var(--line)}
+.capnum{font-size:10px;color:var(--sand);font-weight:700;padding-top:7px}.cap h3{font-size:28px;margin:0}.cap p{margin:0 0 18px;color:#5c6862}.tags{display:flex;flex-wrap:wrap;gap:8px}.tags span{font-size:11px;border:1px solid #d1ccc1;border-radius:999px;padding:7px 10px;background:#fbfaf7;color:var(--ink2)}
+
+.dark{background:var(--ink);color:#fff;padding:105px 0}.dark h2{color:#fff}.dark .eyebrow{color:#9ba9a3}.dark-top{display:grid;grid-template-columns:190px 1fr;gap:58px;margin-bottom:64px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid rgba(255,255,255,.18)}.step{padding:25px 24px 0 0;min-height:220px}.step+.step{border-left:1px solid rgba(255,255,255,.14);padding-left:24px}.step span{font-size:10px;color:#d5c196;font-weight:700}.step h3{color:#fff;font-family:Arial,Helvetica,sans-serif;font-weight:700;font-size:21px;margin:30px 0 10px}.step p{font-size:13px;color:#b7c4bf;margin:0}
+
+.contract{padding:115px 0;background:#fff}.contract-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:80px}.contract h2{margin:18px 0 20px}.contract-copy>p:not(.eyebrow){color:var(--muted);font-size:17px}
+.meta{margin-top:35px;border-top:1px solid var(--line)}.meta div{padding:17px 0;border-bottom:1px solid var(--line)}.meta small{display:block;font-size:9px;letter-spacing:.15em;color:#8a928e;font-weight:700}.meta b{display:block;margin-top:5px;font-size:13px;color:var(--ink)}
+.codes{border:1px solid var(--line);background:var(--paper);border-radius:18px;overflow:hidden}.codehead,.coderow{display:grid;grid-template-columns:145px 1fr;gap:18px;padding:13px 18px;border-bottom:1px solid var(--line)}.codehead{background:var(--ink);color:#fff;font-size:9px;letter-spacing:.14em;text-transform:uppercase;font-weight:700}.coderow b{font-size:13px;color:var(--ink)}.coderow span{font-size:13px;color:#5e6964}.psc{padding:18px}.psc small{display:block;font-size:9px;letter-spacing:.15em;color:#8a928e;font-weight:700;text-transform:uppercase}.psc b{display:block;margin-top:6px}
+
+.cta{background:var(--sand);padding:90px 0;color:var(--ink)}.cta-grid{display:grid;grid-template-columns:1fr .8fr;gap:70px;align-items:end}.cta p{font-size:17px}.email{display:flex;justify-content:space-between;align-items:center;border-top:1px solid rgba(16,34,29,.5);border-bottom:1px solid rgba(16,34,29,.5);padding:17px 0;text-decoration:none;font-weight:700}.email:hover{opacity:.78}
+
+footer{background:#0a1512;color:#dfe5e1;padding:50px 0 20px}.footer-top{display:flex;justify-content:space-between;gap:30px;align-items:end}.footer-top p{text-align:right;color:#8fa099;font-size:12px}.footer-bottom{display:flex;justify-content:space-between;gap:20px;border-top:1px solid rgba(255,255,255,.1);padding-top:17px;margin-top:38px;font-size:10px;color:#6f8078}
+footer .brand{color:#fff}footer .brandtext small{color:#8fa099}
+
+@media(max-width:900px){
+  .menu{display:block}
+  .links{display:none;position:absolute;top:78px;left:-24px;right:-24px;background:rgba(244,240,232,.99);padding:22px 24px 26px;border-bottom:1px solid rgba(16,34,29,.1);flex-direction:column;align-items:flex-start;gap:18px}
+  .links.open{display:flex}.links .contact{width:100%;text-align:center}
+  .hero-grid,.section-grid,.dark-top,.contract-grid,.cta-grid{grid-template-columns:1fr}
+  .hero-grid{min-height:auto;gap:38px;padding:78px 0 68px}
+  .side{max-width:620px}
+  .cap{grid-template-columns:50px 1fr}.cap>div:last-child{grid-column:2}
+  .steps{grid-template-columns:1fr 1fr}
+  .trust-grid{grid-template-columns:1fr}.trust-grid div+div{border-left:0;border-top:1px solid rgba(16,34,29,.12);padding-left:0}
+}
+@media(max-width:620px){
+  .shell{width:min(calc(100% - 30px),var(--max))}
+  nav{height:70px}.links{top:70px;left:-15px;right:-15px}
+  .logo{width:38px;height:38px;flex-basis:38px}.brandtext b{font-size:11px}.brandtext small{font-size:8px}
+  h1{font-size:48px}.hero-grid{padding:58px 0 46px}.kicker{font-size:10px;margin-bottom:18px}.lede{font-size:17px;margin:22px 0 26px}
+  .actions{display:grid;grid-template-columns:1fr;gap:10px}.button,.ghost{display:flex;align-items:center;justify-content:center;min-height:48px}.ghost{border:1px solid rgba(16,34,29,.16);border-radius:999px;background:rgba(255,255,255,.42)}
+  .hero-note{display:grid;grid-template-columns:1fr;gap:14px;margin-top:28px}
+  .side{margin-top:4px;margin-bottom:0}.side-row{padding:15px 0}
+  .statement{padding:75px 0 50px}.capabilities{padding-bottom:75px}.cap{grid-template-columns:1fr;gap:16px;padding:30px 0}.capnum{display:none}.cap>div:last-child{grid-column:1}
+  .dark,.contract{padding:78px 0}.steps{grid-template-columns:1fr}.step,.step+.step{border-left:0;border-top:1px solid rgba(255,255,255,.14);padding:22px 0;min-height:auto}.step h3{margin-top:15px}
+  .codehead,.coderow{grid-template-columns:105px 1fr;padding:12px}.cta{padding:70px 0}.email{font-size:14px}
+  .footer-top,.footer-bottom{flex-direction:column;align-items:flex-start}.footer-top p{text-align:left}
+}
+
+/* V5 refinements: fewer marketing bands, no decorative section numbering */
+.statement{padding-top:96px}
+.cap{grid-template-columns:.85fr 1.2fr}
+.steps{grid-template-columns:repeat(3,1fr)}
+.step h3{margin-top:8px}
+.contract-grid{align-items:start}
+@media(max-width:900px){
+  .cap{grid-template-columns:1fr}
+  .cap>div:last-child{grid-column:1}
+  .steps{grid-template-columns:1fr}
+  .step,.step+.step{border-left:0;border-top:1px solid rgba(255,255,255,.14);padding:24px 0;min-height:auto}
+}
+@media(max-width:620px){
+  .statement{padding-top:70px}
+  .cap{grid-template-columns:1fr}
+}
+
+
+/* V6: buyer-JTBD delivery section */
+.delivery{padding:108px 0 112px}
+.delivery-head{max-width:900px;margin-bottom:62px}
+.delivery-head .eyebrow{
+  font-size:12px;
+  color:var(--sand2);
+  margin-bottom:18px;
+}
+.delivery-head h2{
+  font-size:clamp(48px,6vw,78px);
+  max-width:980px;
+}
+.delivery-intro{
+  max-width:760px;
+  margin:24px 0 0;
+  color:#bac7c1;
+  font-size:17px;
+}
+.delivery-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  border-top:1px solid rgba(255,255,255,.17);
+}
+.delivery-card{
+  padding:28px 26px 8px 0;
+  min-height:315px;
+}
+.delivery-card + .delivery-card{
+  border-left:1px solid rgba(255,255,255,.13);
+  padding-left:26px;
+}
+.icon-wrap{
+  width:48px;height:48px;
+  display:grid;place-items:center;
+  margin-bottom:28px;
+  color:var(--sand2);
+}
+.icon-wrap svg{width:42px;height:42px}
+.delivery-card small{
+  display:block;
+  min-height:28px;
+  color:var(--sand2);
+  font-size:9px;
+  line-height:1.4;
+  font-weight:700;
+  letter-spacing:.13em;
+}
+.delivery-card h3{
+  margin:12px 0 12px;
+  color:#fff;
+  font-family:Arial,Helvetica,sans-serif;
+  font-weight:700;
+  font-size:20px;
+}
+.delivery-card p{
+  margin:0;
+  color:#b8c5bf;
+  font-size:13px;
+  line-height:1.6;
+}
+@media(max-width:980px){
+  .delivery-grid{grid-template-columns:1fr 1fr}
+  .delivery-card:nth-child(3){border-left:0;padding-left:0;border-top:1px solid rgba(255,255,255,.13);padding-top:28px}
+  .delivery-card:nth-child(4){border-top:1px solid rgba(255,255,255,.13);padding-top:28px}
+}
+@media(max-width:620px){
+  .delivery{padding:76px 0}
+  .delivery-head{margin-bottom:38px}
+  .delivery-head h2{font-size:clamp(40px,11vw,52px)}
+  .delivery-intro{font-size:16px}
+  .delivery-grid{grid-template-columns:1fr}
+  .delivery-card,
+  .delivery-card + .delivery-card,
+  .delivery-card:nth-child(3),
+  .delivery-card:nth-child(4){
+    min-height:auto;
+    border-left:0;
+    border-top:1px solid rgba(255,255,255,.13);
+    padding:24px 0 28px;
+  }
+  .icon-wrap{margin-bottom:18px}
+  .delivery-card small{min-height:0}
+}
+
+
+/* V7: full-page JTBD framing */
+.buyer-section{padding:0 0 112px;background:#fff}
+.buyer-intro{display:grid;grid-template-columns:190px 1fr;gap:58px;align-items:start;margin-bottom:48px}
+.buyer-intro h2{
+  margin:0;
+  font-family:Georgia,'Times New Roman',serif;
+  font-size:clamp(40px,5vw,62px);
+  line-height:1.04;
+  letter-spacing:-.04em;
+  font-weight:500;
+  color:var(--ink)
+}
+.buyer-grid{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.buyer-card{padding:34px 42px 38px 0}
+.buyer-card+.buyer-card{border-left:1px solid var(--line);padding-left:42px}
+.buyer-card>span{display:block;color:var(--sand);font-size:9px;letter-spacing:.15em;font-weight:700}
+.buyer-card h3{font-size:27px;margin:16px 0 12px}
+.buyer-card p{margin:0;color:var(--muted);max-width:520px}
+.delivery-kicker{
+  margin:0 0 18px;
+  color:var(--sand2);
+  font-family:Georgia,'Times New Roman',serif;
+  font-size:clamp(30px,3.3vw,44px);
+  line-height:1;
+  font-weight:500
+}
+.delivery-head h2{max-width:1000px}
+.footer-contact{text-align:right;display:flex;flex-direction:column;align-items:flex-end;gap:4px}
+.footer-contact small{font-size:9px;letter-spacing:.16em;color:#7f9189;font-weight:700}
+.footer-contact a{color:var(--sand2);font-weight:700;text-decoration:none;font-size:15px}
+.footer-contact a:hover{color:#fff}
+.footer-contact span{font-size:11px;color:#7f9189}
+@media(max-width:900px){
+  .buyer-intro{grid-template-columns:1fr;gap:18px}
+  .buyer-grid{grid-template-columns:1fr}
+  .buyer-card,.buyer-card+.buyer-card{padding:30px 0;border-left:0}
+  .buyer-card+.buyer-card{border-top:1px solid var(--line)}
+  .footer-contact{text-align:left;align-items:flex-start}
+}
+@media(max-width:620px){
+  .buyer-section{padding-bottom:76px}
+  .buyer-intro{margin-bottom:34px}
+  .buyer-card h3{font-size:24px}
+  .footer-contact a{font-size:14px}
+}
+
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header>
+  <nav class="shell">
+    <a class="brand" href="#top" aria-label="Ironwood Creeks home">
+      <span class="logo" aria-hidden="true">
+        <svg viewBox="0 0 64 64" fill="none">
+          <circle cx="32" cy="32" r="29" stroke="#b49562" stroke-width="1.5"/>
+          <path d="M19 41c6-4 9-12 10-24M31 41c5-4 7-10 8-18M42 41c4-3 6-7 7-12" stroke="#10221d" stroke-width="2.3" stroke-linecap="round"/>
+          <path d="M17 45c8-3 15-3 22 0 6 3 11 3 16 0" stroke="#10221d" stroke-width="2.3" stroke-linecap="round"/>
+        </svg>
+      </span>
+      <span class="brandtext"><b>IRONWOOD CREEKS</b><small>SUPPLY &amp; SERVICES</small></span>
+    </a>
+
+    <button class="menu" type="button" aria-expanded="false" aria-controls="site-links" aria-label="Open navigation">
+      <span></span><span></span><span></span>
+    </button>
+
+    <div class="links" id="site-links">
+      <a href="capabilities.html">Capabilities</a>
+      <a href="#approach">How We Deliver</a>
+      <a class="contact" href="contact.html">Discuss a requirement</a>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <svg class="hero-lines" viewBox="0 0 1440 300" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M-30 220c170-80 300-84 430-18 150 77 290 67 440-22 136-80 285-86 630-15"/>
+    <path d="M-30 258c170-65 298-57 427-1 153 66 293 54 443-16 138-65 286-68 630-5"/>
+  </svg>
+
+  <div class="shell hero-grid">
+    <div>
+      <div class="kicker">Supply & Procurement · Facility Services · Business Support</div>
+      <h1>A dependable path from requirement to delivery.</h1>
+      <p class="lede">Ironwood Creeks helps government and prime-contractor buyers source products, coordinate routine facility services, and manage selected business-support requirements—with disciplined pricing, clear communication, and documented execution.</p>
+      <div class="actions">
+        <a class="button" href="contact.html">Discuss a requirement</a>
+        <a class="ghost" href="capabilities.html">View capabilities ↘</a>
+      </div>
+    </div>
+
+    <aside class="side">
+      <div class="side-title">Core capabilities</div>
+      <div class="side-row"><span>01</span><div><b>Supply &amp; procurement</b><small>Furniture, equipment, office and facility products</small></div></div>
+      <div class="side-row"><span>02</span><div><b>Facility support</b><small>Janitorial, grounds and routine site services</small></div></div>
+      <div class="side-row"><span>03</span><div><b>Business support</b><small>Administrative, program and communications support</small></div></div>
+    </aside>
+  </div>
+</section>
+
+
+<section id="capabilities" class="statement">
+  <div class="shell section-grid">
+    <p class="eyebrow">Capabilities</p>
+    <div><h2>Focused capabilities for defined government requirements.</h2><p class="intro">We focus on requirements where scope, pricing, delivery, and performance can be managed clearly from the start.</p></div>
+  </div>
+</section>
+
+<section class="capabilities">
+  <div class="shell caplist">
+    <article class="cap">
+      <div><h3>Supply &amp; Procurement</h3></div>
+      <div><p>Products sourced against defined specifications, timelines, delivery requirements, and total fulfillment needs.</p><div class="tags"><span>Office furniture</span><span>Office equipment</span><span>Facility supplies</span><span>General supplies</span><span>Delivery &amp; installation</span></div></div>
+    </article>
+    <article class="cap">
+      <div><h3>Facility Services</h3></div>
+      <div><p>Routine site services designed around performance standards, schedules, and documented completion.</p><div class="tags"><span>Janitorial</span><span>Grounds maintenance</span><span>Facility support</span><span>Vendor coordination</span><span>Quality assurance</span></div></div>
+    </article>
+    <article class="cap">
+      <div><h3>Business Support</h3></div>
+      <div><p>Selected administrative and professional services for organizations that need structured execution support.</p><div class="tags"><span>Administrative support</span><span>Program coordination</span><span>Management support</span><span>Research</span><span>Communications</span></div></div>
+    </article>
+  </div>
+</section>
+
+
+
+<section id="approach" class="dark delivery">
+  <div class="shell">
+    <div class="delivery-head">
+      <p class="delivery-kicker">How We Deliver</p>
+      <h2>Built around what procurement teams are accountable for.</h2>
+      <p class="delivery-intro">
+        Cost, quality, schedule, and administrative control all matter. Our operating model is designed to make the requirement easier to award, execute, and close out.
+      </p>
+    </div>
+
+    <div class="delivery-grid">
+      <article class="delivery-card">
+        <div class="icon-wrap" aria-hidden="true">
+          <svg viewBox="0 0 48 48" fill="none">
+            <path d="M24 5l14 5v11c0 9-5.7 16.2-14 21-8.3-4.8-14-12-14-21V10l14-5z" stroke="currentColor" stroke-width="2"/>
+            <path d="M17.5 23.5l4.2 4.2L31 18.5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <small>REDUCE EXECUTION RISK</small>
+        <h3>Clarify before committing</h3>
+        <p>Confirm specifications, schedule, delivery conditions, dependencies, and acceptance requirements before pricing or committing resources.</p>
+      </article>
+
+      <article class="delivery-card">
+        <div class="icon-wrap" aria-hidden="true">
+          <svg viewBox="0 0 48 48" fill="none">
+            <path d="M8 15h32M8 24h32M8 33h32" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            <circle cx="17" cy="15" r="4" fill="#10221d" stroke="currentColor" stroke-width="2"/>
+            <circle cx="31" cy="24" r="4" fill="#10221d" stroke="currentColor" stroke-width="2"/>
+            <circle cx="21" cy="33" r="4" fill="#10221d" stroke="currentColor" stroke-width="2"/>
+          </svg>
+        </div>
+        <small>APPLY COST DISCIPLINE</small>
+        <h3>Price the full requirement</h3>
+        <p>Evaluate qualified supply and service options against the total need—including delivery, installation, labor, and execution costs where applicable.</p>
+      </article>
+
+      <article class="delivery-card">
+        <div class="icon-wrap" aria-hidden="true">
+          <svg viewBox="0 0 48 48" fill="none">
+            <circle cx="12" cy="24" r="5" stroke="currentColor" stroke-width="2"/>
+            <circle cx="36" cy="13" r="5" stroke="currentColor" stroke-width="2"/>
+            <circle cx="36" cy="35" r="5" stroke="currentColor" stroke-width="2"/>
+            <path d="M17 22l14-7M17 26l14 7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <small>PROTECT THE SCHEDULE</small>
+        <h3>Coordinate the moving parts</h3>
+        <p>Manage suppliers, service partners, delivery dates, dependencies, and issue resolution through one accountable coordination point.</p>
+      </article>
+
+      <article class="delivery-card">
+        <div class="icon-wrap" aria-hidden="true">
+          <svg viewBox="0 0 48 48" fill="none">
+            <path d="M14 6h15l7 7v29H14V6z" stroke="currentColor" stroke-width="2"/>
+            <path d="M29 6v8h7M19 23h12M19 29h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            <path d="M19 35l3 3 7-7" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <small>SUPPORT A CLEAN CLOSEOUT</small>
+        <h3>Document performance</h3>
+        <p>Track completion, address exceptions promptly, and support acceptance, invoicing, and future performance records with clear documentation.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+
+
+
+<section class="cta" id="contact">
+  <div class="shell cta-grid">
+    <div><p class="eyebrow">Contact</p><h2>Tell us what needs to get done.</h2></div>
+    <div><p>Send the scope, specifications, delivery location, and timeline. We’ll review fit, identify any questions, and respond directly.</p><a class="email" href="mailto:info@ironwoodcreeks.com"><span>info@ironwoodcreeks.com</span><span>↗</span></a></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="shell footer-top">
+    <a class="brand" href="#top">
+      <span class="logo" aria-hidden="true">
+        <svg viewBox="0 0 64 64" fill="none">
+          <circle cx="32" cy="32" r="29" stroke="#b49562" stroke-width="1.5"/>
+          <path d="M19 41c6-4 9-12 10-24M31 41c5-4 7-10 8-18M42 41c4-3 6-7 7-12" stroke="#d4c19c" stroke-width="2.3" stroke-linecap="round"/>
+          <path d="M17 45c8-3 15-3 22 0 6 3 11 3 16 0" stroke="#d4c19c" stroke-width="2.3" stroke-linecap="round"/>
+        </svg>
+      </span>
+      <span class="brandtext"><b>IRONWOOD CREEKS</b><small>SUPPLY &amp; SERVICES</small></span>
+    </a>
+    <div class="footer-contact">
+      <small>CONTACT</small>
+      <a href="mailto:info@ironwoodcreeks.com">info@ironwoodcreeks.com ↗</a>
+      <span>Ironwood Creeks Supply &amp; Services LLC · Georgia, USA</span>
+    </div>
+  </div>
+  <div class="shell footer-bottom"><span>© 2026 Ironwood Creeks Supply &amp; Services LLC</span><span>Supplier and service availability varies by requirement and location.</span></div>
+</footer>
+
+<script>
+const menu=document.querySelector('.menu');
+const links=document.querySelector('.links');
+menu?.addEventListener('click',()=>{
+  const open=links.classList.toggle('open');
+  menu.setAttribute('aria-expanded',String(open));
+});
+links?.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{
+  links.classList.remove('open');
+  menu?.setAttribute('aria-expanded','false');
+}));
+</script>
+</body>
+</html>
