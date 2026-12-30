@@ -3,7 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Ironwood Creeks | Supply & Services</title>
+<title>Government Supply &amp; Services | Ironwood Creeks</title>
+<link rel="canonical" href="https://www.ironwoodcreeks.com/">
+<meta property="og:url" content="https://www.ironwoodcreeks.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Government Supply &amp; Services | Ironwood Creeks">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Government Supply & Services | Ironwood Creeks","url":"https://www.ironwoodcreeks.com/","publisher":{"@type":"Organization","name":"Ironwood Creeks Supply & Services LLC","url":"https://www.ironwoodcreeks.com/","email":"info@ironwoodcreeks.com"}}</script>
 <meta name="description" content="Ironwood Creeks Supply & Services LLC provides federal supply, facility services, and business support.">
 <meta name="theme-color" content="#10221d">
 <style>
@@ -239,6 +244,9 @@ footer .brand{color:#fff}footer .brandtext small{color:#8fa099}
   .footer-contact a{font-size:14px}
 }
 
+a:focus-visible,button:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+[id]{scroll-margin-top:96px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
@@ -428,6 +436,7 @@ const links=document.querySelector('.links');
 menu?.addEventListener('click',()=>{
   const open=links.classList.toggle('open');
   menu.setAttribute('aria-expanded',String(open));
+    menu.setAttribute('aria-label',open?'Close navigation':'Open navigation');
 });
 links?.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{
   links.classList.remove('open');

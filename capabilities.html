@@ -3,7 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Capabilities | Ironwood Creeks</title>
+<title>Supply, Facilities &amp; Business Support | Ironwood Creeks</title>
+<link rel="canonical" href="https://www.ironwoodcreeks.com/capabilities.html">
+<meta property="og:url" content="https://www.ironwoodcreeks.com/capabilities.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Supply, Facilities &amp; Business Support | Ironwood Creeks">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Supply, Facilities & Business Support | Ironwood Creeks","url":"https://www.ironwoodcreeks.com/capabilities.html","publisher":{"@type":"Organization","name":"Ironwood Creeks Supply & Services LLC","url":"https://www.ironwoodcreeks.com/","email":"info@ironwoodcreeks.com"}}</script>
 <meta name="description" content="Ironwood Creeks supports government and prime-contractor requirements across supply and procurement, facility services, and selected business support.">
 <meta name="theme-color" content="#10221d">
 <style>
@@ -562,6 +567,9 @@ footer .brand{color:#fff}footer .brandtext small{color:#8fa099}
   }
 }
 
+a:focus-visible,button:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+[id]{scroll-margin-top:96px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
@@ -760,14 +768,14 @@ footer .brand{color:#fff}footer .brandtext small{color:#8fa099}
         <small>GOVERNMENT BUYERS</small>
         <h3>Need support on a requirement?</h3>
         <p>Send the scope, RFQ/RFI, specifications, location, timeline, or the basic need. We’ll respond with questions and next steps.</p>
-        <a href="mailto:info@ironwoodcreeks.com?subject=Government%20Requirement"><span>Discuss a government requirement</span><span>↗</span></a>
+        <a href="mailto:info@ironwoodcreeks.com?subject=Government%20Requirement&amp;body=Requirement%20or%20public%20solicitation%20link%3A%20%0D%0ADelivery%20location%3A%20%0D%0AResponse%20deadline%20and%20time%20zone%3A%20%0D%0ARequired%20delivery%20date%3A%20%0D%0APoint%20of%20contact%3A%20"><span>Discuss a government requirement</span><span>↗</span></a>
       </article>
 
       <article class="conversion-card">
         <small>PRIME CONTRACTORS</small>
         <h3>Need supplier or subcontract support?</h3>
         <p>Share the work package, sourcing need, teaming requirement, or deliverable. We’ll review where Ironwood can support execution.</p>
-        <a href="mailto:info@ironwoodcreeks.com?subject=Prime%20Contractor%20Support"><span>Discuss prime-contractor support</span><span>↗</span></a>
+        <a href="mailto:info@ironwoodcreeks.com?subject=Prime%20Contractor%20Support&amp;body=Work%20package%20or%20subcontract%20scope%3A%20%0D%0ADelivery%20location%3A%20%0D%0AResponse%20deadline%20and%20time%20zone%3A%20%0D%0ARequired%20delivery%20date%3A%20%0D%0APoint%20of%20contact%3A%20"><span>Discuss prime-contractor support</span><span>↗</span></a>
       </article>
     </div>
 
@@ -809,11 +817,13 @@ if(menu && links){
   menu.addEventListener('click',function(){
     const open=links.classList.toggle('open');
     menu.setAttribute('aria-expanded',String(open));
+    menu.setAttribute('aria-label',open?'Close navigation':'Open navigation');
   });
   links.querySelectorAll('a').forEach(function(a){
     a.addEventListener('click',function(){
       links.classList.remove('open');
       menu.setAttribute('aria-expanded','false');
+      menu.setAttribute('aria-label','Open navigation');
     });
   });
 }

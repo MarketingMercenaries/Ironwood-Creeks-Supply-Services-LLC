@@ -3,7 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Discuss a Requirement | Ironwood Creeks</title>
+<title>Discuss a Government Requirement | Ironwood Creeks</title>
+<link rel="canonical" href="https://www.ironwoodcreeks.com/contact.html">
+<meta property="og:url" content="https://www.ironwoodcreeks.com/contact.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Discuss a Government Requirement | Ironwood Creeks">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ContactPage","name":"Discuss a Government Requirement | Ironwood Creeks","url":"https://www.ironwoodcreeks.com/contact.html","publisher":{"@type":"Organization","name":"Ironwood Creeks Supply & Services LLC","url":"https://www.ironwoodcreeks.com/","email":"info@ironwoodcreeks.com"}}</script>
 <meta name="description" content="Discuss a government requirement, sourcing need, or prime-contractor support opportunity with Ironwood Creeks.">
 <meta name="theme-color" content="#10221d">
 <style>
@@ -842,6 +847,9 @@ footer .brand{color:#fff}footer .brandtext small{color:#8fa099}
   .contact-hero-grid{max-width:none}
 }
 
+a:focus-visible,button:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+[id]{scroll-margin-top:96px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
@@ -880,8 +888,7 @@ footer .brand{color:#fff}footer .brandtext small{color:#8fa099}
       <div class="kicker">Discuss a Requirement</div>
       <h1>Start with what you already have.</h1>
       <p>
-        A complete solicitation package is not required to begin the conversation. Send the requirement,
-        scope, product list, work package, or simply the need you are trying to solve.
+        Start with a short scope or a public solicitation link. Please keep sensitive or restricted information out of email.
       </p>
     </div>
   </div>
@@ -896,7 +903,7 @@ footer .brand{color:#fff}footer .brandtext small{color:#8fa099}
         Share the RFQ, RFI, statement of work, specifications, product list, delivery requirement,
         or a short description of the need.
       </p>
-      <a href="mailto:info@ironwoodcreeks.com?subject=Government%20Requirement"><span>Discuss a government requirement</span><span>↗</span></a>
+      <a href="mailto:info@ironwoodcreeks.com?subject=Government%20Requirement&amp;body=Requirement%20or%20public%20solicitation%20link%3A%20%0D%0ADelivery%20location%3A%20%0D%0AResponse%20deadline%20and%20time%20zone%3A%20%0D%0ARequired%20delivery%20date%3A%20%0D%0APoint%20of%20contact%3A%20"><span>Discuss a government requirement</span><span>↗</span></a>
     </article>
 
     <article class="path-card">
@@ -906,7 +913,7 @@ footer .brand{color:#fff}footer .brandtext small{color:#8fa099}
         Share the sourcing need, work package, teaming requirement, subcontract scope, or deliverable
         you need additional capacity to execute.
       </p>
-      <a href="mailto:info@ironwoodcreeks.com?subject=Prime%20Contractor%20Support"><span>Discuss prime-contractor support</span><span>↗</span></a>
+      <a href="mailto:info@ironwoodcreeks.com?subject=Prime%20Contractor%20Support&amp;body=Work%20package%20or%20subcontract%20scope%3A%20%0D%0ADelivery%20location%3A%20%0D%0AResponse%20deadline%20and%20time%20zone%3A%20%0D%0ARequired%20delivery%20date%3A%20%0D%0APoint%20of%20contact%3A%20"><span>Discuss prime-contractor support</span><span>↗</span></a>
     </article>
   </div>
 </section>
@@ -926,7 +933,7 @@ footer .brand{color:#fff}footer .brandtext small{color:#8fa099}
         <div class="send-row"><span>02</span><div><strong>Where</strong><p>Delivery location, place of performance, installation site, or service area.</p></div></div>
         <div class="send-row"><span>03</span><div><strong>When</strong><p>Quote due date, required delivery date, period of performance, or other schedule constraints.</p></div></div>
         <div class="send-row"><span>04</span><div><strong>Important constraints</strong><p>Set-aside, brand-or-equal requirements, access restrictions, installation needs, wage requirements, or other known conditions.</p></div></div>
-        <div class="send-row"><span>05</span><div><strong>Supporting documents</strong><p>RFQ/RFI, statement of work, drawings, attachments, product schedules, or other available files.</p></div></div>
+        <div class="send-row"><span>05</span><div><strong>Supporting documents</strong><p>Public links to a solicitation, statement of work or product schedule.</p></div></div>
       </div>
     </div>
   </div>
@@ -939,7 +946,7 @@ footer .brand{color:#fff}footer .brandtext small{color:#8fa099}
     <p class="contact-direct-copy">
       Share the scope, solicitation, product list, work package, or a short description of the need.
     </p>
-    <a class="direct-link" href="mailto:info@ironwoodcreeks.com?subject=Discuss%20a%20Requirement">
+    <a class="direct-link" href="mailto:info@ironwoodcreeks.com?subject=Discuss%20a%20Requirement&amp;body=Requirement%20or%20public%20solicitation%20link%3A%20%0D%0ADelivery%20location%3A%20%0D%0AResponse%20deadline%20and%20time%20zone%3A%20%0D%0ARequired%20delivery%20date%3A%20%0D%0APoint%20of%20contact%3A%20">
       <span>info@ironwoodcreeks.com</span>
       <span>↗</span>
     </a>
@@ -980,11 +987,13 @@ if(menu && links){
   menu.addEventListener('click',function(){
     const open=links.classList.toggle('open');
     menu.setAttribute('aria-expanded',String(open));
+    menu.setAttribute('aria-label',open?'Close navigation':'Open navigation');
   });
   links.querySelectorAll('a').forEach(function(a){
     a.addEventListener('click',function(){
       links.classList.remove('open');
       menu.setAttribute('aria-expanded','false');
+      menu.setAttribute('aria-label','Open navigation');
     });
   });
 }
